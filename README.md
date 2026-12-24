@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-10 · 14 次提交 · **千界花园 G5 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-survey/commits/main) · **千界花园 G5 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把「大规模调研 + GitHub 该抄的抄」做成**常态化项目**：维护复用矩阵、采纳清单与跟踪台账，服务 G0–G4 全部研究线。
 
@@ -62,7 +62,7 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | FCF schema |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 目录索引 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | FCF schema |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 目录索引 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
